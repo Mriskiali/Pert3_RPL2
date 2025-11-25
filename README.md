@@ -4,7 +4,7 @@ Aplikasi sederhana berbasis **Console (CLI)** untuk mengelola data mahasiswa. Pr
 
 Aplikasi ini terintegrasi dengan database **MySQL** untuk penyimpanan data persisten.
 
-## 📋 Fitur Aplikasi
+## Fitur Aplikasi
 
 Berdasarkan kode yang tersedia, aplikasi ini memiliki fitur CRUD sebagai berikut:
 1.  **Lihat Data**: Menampilkan seluruh daftar mahasiswa (NPM, Nama, Semester, IPK).
@@ -13,7 +13,7 @@ Berdasarkan kode yang tersedia, aplikasi ini memiliki fitur CRUD sebagai berikut
 4.  **Hapus Data**: Menghapus data mahasiswa berdasarkan ID.
 5.  **Cek Koneksi**: Fitur utilitas untuk memastikan aplikasi terhubung ke database MySQL.
 
-## 🛠️ Teknologi & Tools
+## Teknologi & Tools
 
 * **Bahasa**: Java 21
 * **Build Tool**: Apache Maven
@@ -21,7 +21,7 @@ Berdasarkan kode yang tersedia, aplikasi ini memiliki fitur CRUD sebagai berikut
 * **Driver JDBC**: `mysql-connector-java` versi 8.0.33
 * **IDE (Opsional)**: NetBeans / IntelliJ IDEA / VS Code
 
-## 📂 Struktur Project (MVC)
+## Struktur Project (MVC)
 
 Project ini diorganisir ke dalam paket-paket berikut untuk memisahkan tanggung jawab kode:
 
